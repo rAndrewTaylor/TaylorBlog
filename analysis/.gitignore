@@ -1,0 +1,12 @@
+# Rebuilt from the committed raw snapshots; never the source of truth.
+data/warehouse.duckdb
+
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+uv.lock
+
+writeup/figures/*.png
+writeup/figures/*.svg
